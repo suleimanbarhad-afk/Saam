@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { PageShell } from "@/components/layout/page-shell";
 
@@ -20,18 +21,30 @@ export default function AboutPage() {
           <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-violet-400">
             Introduction
           </h2>
-          <div className="max-w-3xl space-y-5 text-base leading-7 text-zinc-400">
-            <p>
-              I approach software development as a continuous process of
-              understanding problems, testing assumptions, and turning ideas
-              into systems that people can use reliably.
-            </p>
-            <p>
-              My interests span full-stack development, Python, machine learning,
-              artificial intelligence, cloud computing, and data engineering.
-              I am especially interested in work where thoughtful engineering
-              meets clear practical value.
-            </p>
+          <div className="grid items-start gap-8 sm:grid-cols-[220px_1fr]">
+            <div className="overflow-hidden rounded-lg border border-white/8 bg-zinc-950/40 p-2">
+              <Image
+                src="/images/suleiman-profile.webp"
+                alt="Suleiman Osman Dahir"
+                width={698}
+                height={714}
+                className="h-auto w-full object-contain"
+                sizes="220px"
+              />
+            </div>
+            <div className="max-w-2xl space-y-5 text-base leading-7 text-zinc-400">
+              <p>
+                I approach software development as a continuous process of
+                understanding problems, testing assumptions, and turning ideas
+                into systems that people can use reliably.
+              </p>
+              <p>
+                My interests span full-stack development, Python, machine learning,
+                artificial intelligence, cloud computing, and data engineering.
+                I am especially interested in work where thoughtful engineering
+                meets clear practical value.
+              </p>
+            </div>
           </div>
         </section>
 
