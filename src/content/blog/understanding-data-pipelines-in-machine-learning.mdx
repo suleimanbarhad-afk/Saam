@@ -1,0 +1,22 @@
+---
+title: Understanding Data Pipelines in Machine Learning
+category: Data Engineering
+status: Draft
+---
+
+## Draft scope
+
+This article will introduce the flow of data in a machine learning system, without claiming a specific production implementation or measured result.
+
+## Main pipeline stages
+
+A typical pipeline may include collection, validation, transformation, storage, training inputs, and monitoring. Each stage should have clear inputs and outputs.
+
+```python
+def validate_rows(rows):
+    return [row for row in rows if all(row.values())]
+```
+
+## Reliability considerations
+
+The completed draft should discuss reproducibility, schema changes, failure handling, and the separation of pipeline components.
